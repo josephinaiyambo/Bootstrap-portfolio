@@ -1,0 +1,375 @@
+
+:root {
+  --blue:      #2563eb;
+  --blue-dark: #1d4ed8;
+  --surface:   #f8faff;
+  --card:      #ffffff;
+  --border:    #e5e7eb;
+  --text:      #111827;
+  --muted:     #6b7280;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--surface);
+  color: var(--text);
+}
+
+h1, h2, h3 {
+  font-family: 'DM Serif Display', serif;
+}
+
+.navbar {
+  background: #fff;
+  border-bottom: 1px solid var(--border);
+}
+
+.navbar-brand {
+  font-family: 'DM Serif Display', serif;
+  font-size: 1.2rem;
+  color: var(--blue) !important;
+}
+
+.nav-link {
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: var(--muted) !important;
+  transition: color 0.2s;
+}
+
+.nav-link:hover {
+  color: var(--blue) !important;
+}
+
+.section-label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--blue);
+  margin-bottom: 0.35rem;
+}
+
+.section-title {
+  font-size: 1.9rem;
+  margin-bottom: 0.4rem;
+}
+
+.divider {
+  width: 38px;
+  height: 3px;
+  background: var(--blue);
+  border-radius: 2px;
+  margin-bottom: 2.5rem;
+}
+
+#about {
+  padding: 5rem 0;
+}
+
+.profile-ring {
+  width: 148px;
+  height: 148px;
+  border-radius: 50%;
+  border: 3px solid var(--blue);
+  overflow: hidden;
+  flex-shrink: 0;
+  transition: box-shadow 0.25s;
+}
+
+.profile-ring:hover {
+  box-shadow: 0 0 0 6px rgba(37, 99, 235, 0.15);
+}
+
+.profile-ring img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.about-text p {
+  color: var(--muted);
+  line-height: 1.85;
+  margin-bottom: 0.85rem;
+}
+
+.about-text strong {
+  color: var(--text);
+}
+
+.about-meta {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.about-meta a {
+  color: var(--blue);
+  text-decoration: none;
+}
+
+.about-meta a:hover {
+  text-decoration: underline;
+}
+
+.btn-cv {
+  display: inline-block;
+  margin-top: 0.9rem;
+  padding: 0.55rem 1.4rem;
+  background: var(--blue);
+  color: #fff !important;
+  border-radius: 8px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  text-decoration: none !important;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.btn-cv:hover {
+  background: var(--blue-dark);
+  transform: translateY(-2px);
+}
+
+#skills {
+  background: #fff;
+  padding: 5rem 0;
+}
+
+.skill-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 1.6rem;
+  height: 100%;
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.skill-card:hover {
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.07);
+  transform: translateY(-2px);
+}
+
+.skill-category {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--blue);
+  margin-bottom: 1rem;
+}
+
+.skill-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.skill-list li {
+  font-size: 0.88rem;
+  color: var(--text);
+  padding: 0.3rem 0;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.skill-list li::before {
+  content: '›';
+  color: var(--blue);
+  font-size: 1.1rem;
+  line-height: 1;
+}
+
+#projects {
+  padding: 5rem 0;
+}
+
+.project-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  overflow: hidden;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.project-card:hover {
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  transform: translateY(-3px);
+}
+
+.card-banner {
+  background: linear-gradient(135deg, #1d4ed8 0%, #2563eb 60%, #3b82f6 100%);
+  height: 84px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'DM Serif Display', serif;
+  font-size: 1rem;
+  color: #fff;
+  padding: 0.5rem 1.2rem;
+  text-align: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.card-body {
+  padding: 1.2rem;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.badge-tag {
+  font-size: 0.65rem;
+  font-weight: 600;
+  background: #f3f4f6;
+  color: var(--muted);
+  padding: 0.25rem 0.6rem;
+  border-radius: 4px;
+}
+
+.card-desc {
+  font-size: 0.82rem;
+  color: var(--muted);
+  line-height: 1.65;
+  flex: 1;
+}
+
+.btn-gh {
+  font-size: 0.78rem;
+  font-weight: 500;
+  padding: 0.4rem 0.95rem;
+  border-radius: 7px;
+  border: 1px solid var(--border);
+  color: var(--text);
+  text-decoration: none;
+  transition: all 0.2s;
+}
+
+.btn-gh:hover {
+  background: var(--blue);
+  color: #fff;
+  border-color: var(--blue);
+}
+
+.upcoming-badge {
+  font-size: 0.62rem;
+  font-weight: 700;
+  background: rgba(255, 255, 255, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  color: #fff;
+  padding: 0.2rem 0.6rem;
+  border-radius: 20px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+#contact {
+  background: #fff;
+  padding: 5rem 0;
+}
+
+.contact-card {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 0.9rem 1rem;
+  font-size: 0.85rem;
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  transition: border-color 0.2s;
+}
+
+.contact-card:hover {
+  border-color: var(--blue);
+}
+
+.contact-card .ico {
+  font-size: 1.1rem;
+  color: var(--blue);
+}
+
+.contact-card .ct {
+  font-weight: 500;
+  color: var(--text);
+  text-decoration: none;
+}
+
+.contact-card .ct:hover {
+  color: var(--blue);
+}
+
+.contact-card .cl {
+  font-size: 0.7rem;
+  color: #9ca3af;
+}
+
+.form-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #374151;
+}
+
+.form-control {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.9rem;
+  color: var(--text);
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form-control:focus {
+  border-color: var(--blue);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+  background: #fff;
+}
+
+.form-control.is-invalid {
+  border-color: #ef4444;
+}
+
+.invalid-feedback {
+  font-size: 0.72rem;
+  color: #ef4444;
+  display: block;
+}
+
+.btn-send {
+  background: var(--blue);
+  border: none;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  padding: 0.75rem;
+  width: 100%;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.btn-send:hover {
+  background: var(--blue-dark);
+  transform: translateY(-1px);
+}
+
+.success-box {
+  background: #ecfdf5;
+  border: 1px solid #6ee7b7;
+  border-radius: 8px;
+  padding: 0.8rem 1rem;
+  font-size: 0.85rem;
+  color: #065f46;
+  display: none;
+}
+
+footer {
+  text-align: center;
+  padding: 2rem;
+  font-size: 0.8rem;
+  color: #9ca3af;
+  border-top: 1px solid var(--border);
+}
